@@ -1,0 +1,11 @@
+build/
+build-*/
+.qtcreator/
+*.user
+*.user.*
+CMakeFiles/
+CMakeCache.txt
+*.exe
+*.obj
+*.pdb
+.env
